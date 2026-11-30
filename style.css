@@ -45,6 +45,7 @@ body{
 }
 
 .img2{
+    width: 570px;
     border-radius: 30px;
     padding: 10px;
 }
@@ -80,6 +81,7 @@ body{
 }
 
 .img3{
+    width: 580px;
     border-radius: 30px;
     padding: 10px;
 }
